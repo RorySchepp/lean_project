@@ -11,6 +11,8 @@ Formalization of the main theorem of
 This file is self-contained: it contains every definition needed to state the main
 result (beyond Mathlib), together with the statement itself, `UnDi.main_result`.
 Nothing in it is proved; the proof lives elsewhere and is checked by Lean.
+`UnDi/Main.lean` then proves `main_theorem : main_result` in one line
+(it cannot live here, since the proof development imports this file).
 
 Contents:
 1. Monoid presentations (§2.4).
