@@ -12,6 +12,7 @@
    relations of Figure 1) and `main_result : Prop`.
 3. **Proof** (`UnDi/Proof/`) — follows the paper. Not trusted (checked by Lean).
    * `LevelMatrices.lean` — row action of one-/two-level matrices, conjugate transposes.
+   * `Ring.lean` — `z ∈ 𝔻[i] ↔ z = (a + b i)/2^k` (`mem_Di_iff`); closure under conjugation. Done.
    * `Soundness.lean` — all 19 relations of Figure 1 hold; hence `sound` (Remark 3.2). Done.
    * `Generators.lean` — every word evaluates into `U n`. Done.
    * Still to do: exact synthesis (Cor. 2.13) and completeness (§3.4, Appendix).

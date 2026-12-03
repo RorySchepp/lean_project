@@ -1,4 +1,5 @@
 import UnDi.Proof.Soundness
+import UnDi.Proof.Ring
 
 /-!
 # The generators lie in `U_n(𝔻[i])`
@@ -13,10 +14,6 @@ namespace UnDi
 open Matrix
 
 variable {n : ℕ}
-
-theorem I_mem_Di : Complex.I ∈ Di := Subring.subset_closure (by simp)
-
-theorem half_mem_Di : (1 / 2 : ℂ) ∈ Di := Subring.subset_closure (by simp)
 
 theorem κ_mem_Di : κ ∈ Di := by
   rw [κ_eq, div_eq_mul_one_div]
