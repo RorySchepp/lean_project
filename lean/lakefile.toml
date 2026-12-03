@@ -1,0 +1,14 @@
+name = "UnDi"
+defaultTargets = ["UnDi"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "master"
+
+[[lean_lib]]
+name = "UnDi"
