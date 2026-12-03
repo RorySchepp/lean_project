@@ -5,5 +5,8 @@ import UnDi.Proof.Parity
 import UnDi.Proof.Lde
 import UnDi.Proof.Soundness
 import UnDi.Proof.Generators
+import UnDi.Proof.UnitVector
+import UnDi.Proof.RowOps
+import UnDi.Proof.Synthesis
 import UnDi.Bridge
 import UnDi.Main

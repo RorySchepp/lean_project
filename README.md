@@ -17,7 +17,12 @@
    * `Lde.lean` — denominator exponents and `lde` for elements, vectors, matrices (Def. 2.4). Done.
    * `Soundness.lean` — all 19 relations of Figure 1 hold; hence `sound` (Remark 3.2). Done.
    * `Generators.lean` — every word evaluates into `U n`. Done.
-   * Still to do: exact synthesis (Cor. 2.13) and completeness (§3.4, Appendix).
+   * `UnitVector.lean` — unit vectors, Lemma 2.7, Lemma 2.9. Done.
+   * `RowOps.lean` — row actions of `K† = K⁷` and `i^q`, Lemma 2.10. Done.
+   * `Synthesis.lean` — pivot, level (Def. 2.15), syllables (Cor. 2.8, Lemma 2.10), Algorithm 2.14
+     as `normal` (well-founded recursion on the level), Theorem 2.16 (`normal_spec`),
+     Lemma 2.12, Corollary 2.13 (`range_interp`). Done.
+   * Still to do: completeness (§3, Appendix).
 4. **Bridge** (`UnDi/Bridge.lean`) — derives `main_result` from the proof development
    (currently `sorry`). **Main** (`UnDi/Main.lean`) imports only Bridge and proves
    `main_theorem : main_result` in one line.
